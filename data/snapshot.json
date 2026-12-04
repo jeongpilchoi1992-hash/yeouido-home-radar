@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:59:44+09:00",
+  "generated_at": "2026-12-04T19:40:18+09:00",
   "focus": "서울 영등포구 여의도동",
   "sources": {
     "cheongyak": {
@@ -1954,17 +1954,6 @@
     },
     {
       "dong": "여의도동",
-      "name": "(61-3)",
-      "use": "오피스텔",
-      "area": 62.43,
-      "floor": 7.0,
-      "year_built": "1991",
-      "amount_manwon": "44500",
-      "contract_day": "20261110",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "대우트럼프월드",
       "use": "오피스텔",
       "area": 40.22,
@@ -1976,12 +1965,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "(주)신한 여의도 드림리버 오피스텔",
+      "name": "(61-3)",
       "use": "오피스텔",
-      "area": 24.5,
-      "floor": 8.0,
-      "year_built": "2019",
-      "amount_manwon": "25000",
+      "area": 62.43,
+      "floor": 7.0,
+      "year_built": "1991",
+      "amount_manwon": "44500",
+      "contract_day": "20261110",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "맨하탄21리빙텔",
+      "use": "오피스텔",
+      "area": 41.58,
+      "floor": 11.0,
+      "year_built": "2001",
+      "amount_manwon": "22000",
       "contract_day": "20261106",
       "gu": "영등포구"
     },
@@ -1998,12 +1998,12 @@
     },
     {
       "dong": "여의도동",
-      "name": "맨하탄21리빙텔",
+      "name": "(주)신한 여의도 드림리버 오피스텔",
       "use": "오피스텔",
-      "area": 41.58,
-      "floor": 11.0,
-      "year_built": "2001",
-      "amount_manwon": "22000",
+      "area": 24.5,
+      "floor": 8.0,
+      "year_built": "2019",
+      "amount_manwon": "25000",
       "contract_day": "20261106",
       "gu": "영등포구"
     },
@@ -2042,17 +2042,6 @@
     },
     {
       "dong": "여의도동",
-      "name": "힐스테이트 여의도 파인루체",
-      "use": "오피스텔",
-      "area": 46.94,
-      "floor": 9.0,
-      "year_built": "2023",
-      "amount_manwon": "56000",
-      "contract_day": "20261103",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "한양",
       "use": "아파트",
       "area": 109.42,
@@ -2064,13 +2053,13 @@
     },
     {
       "dong": "여의도동",
-      "name": "여의도파라곤",
+      "name": "힐스테이트 여의도 파인루체",
       "use": "오피스텔",
-      "area": 34.21,
-      "floor": 12.0,
-      "year_built": "2005",
-      "amount_manwon": "32000",
-      "contract_day": "20261102",
+      "area": 46.94,
+      "floor": 9.0,
+      "year_built": "2023",
+      "amount_manwon": "56000",
+      "contract_day": "20261103",
       "gu": "영등포구"
     },
     {
@@ -2086,13 +2075,13 @@
     },
     {
       "dong": "여의도동",
-      "name": "라이프콤비",
-      "use": "아파트",
-      "area": 131.6,
-      "floor": 15.0,
-      "year_built": "1994",
-      "amount_manwon": "179000",
-      "contract_day": "20261030",
+      "name": "여의도파라곤",
+      "use": "오피스텔",
+      "area": 34.21,
+      "floor": 12.0,
+      "year_built": "2005",
+      "amount_manwon": "32000",
+      "contract_day": "20261102",
       "gu": "영등포구"
     },
     {
@@ -2103,6 +2092,17 @@
       "floor": 21.0,
       "year_built": "2000",
       "amount_manwon": "243000",
+      "contract_day": "20261030",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "라이프콤비",
+      "use": "아파트",
+      "area": 131.6,
+      "floor": 15.0,
+      "year_built": "1994",
+      "amount_manwon": "179000",
       "contract_day": "20261030",
       "gu": "영등포구"
     },
@@ -2152,6 +2152,17 @@
     },
     {
       "dong": "여의도동",
+      "name": "화랑",
+      "use": "아파트",
+      "area": 97.55,
+      "floor": 1.0,
+      "year_built": "1977",
+      "amount_manwon": "230000",
+      "contract_day": "20261026",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
       "name": "더하우스 소호 여의도 오피스텔",
       "use": "오피스텔",
       "area": 23.63,
@@ -2180,17 +2191,6 @@
       "floor": 15.0,
       "year_built": "2023",
       "amount_manwon": "69500",
-      "contract_day": "20261026",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "화랑",
-      "use": "아파트",
-      "area": 97.55,
-      "floor": 1.0,
-      "year_built": "1977",
-      "amount_manwon": "230000",
       "contract_day": "20261026",
       "gu": "영등포구"
     },
@@ -2242,10 +2242,10 @@
       "dong": "여의도동",
       "name": "여의도 the？ 아일랜드 파크",
       "use": "오피스텔",
-      "area": 76.1,
-      "floor": 13.0,
+      "area": 158.28,
+      "floor": 7.0,
       "year_built": "2006",
-      "amount_manwon": "145000",
+      "amount_manwon": "300000",
       "contract_day": "20261019",
       "gu": "영등포구"
     },
@@ -2253,10 +2253,10 @@
       "dong": "여의도동",
       "name": "여의도 the？ 아일랜드 파크",
       "use": "오피스텔",
-      "area": 158.28,
-      "floor": 7.0,
+      "area": 76.1,
+      "floor": 13.0,
       "year_built": "2006",
-      "amount_manwon": "300000",
+      "amount_manwon": "145000",
       "contract_day": "20261019",
       "gu": "영등포구"
     },
@@ -2284,23 +2284,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "브라이튼 여의도",
-      "use": "오피스텔",
-      "area": 44.59,
-      "floor": 42.0,
-      "year_built": "2023",
-      "amount_manwon": "131000",
-      "contract_day": "20261007",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "파크라움 여의도",
       "use": "오피스텔",
       "area": 25.89,
       "floor": 14.0,
       "year_built": "2023",
       "amount_manwon": "25500",
+      "contract_day": "20261007",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "브라이튼 여의도",
+      "use": "오피스텔",
+      "area": 44.59,
+      "floor": 42.0,
+      "year_built": "2023",
+      "amount_manwon": "131000",
       "contract_day": "20261007",
       "gu": "영등포구"
     },
@@ -2383,17 +2383,6 @@
     },
     {
       "dong": "여의도동",
-      "name": "(61-3)",
-      "use": "오피스텔",
-      "area": 58.59,
-      "floor": 11.0,
-      "year_built": "1991",
-      "amount_manwon": "40000",
-      "contract_day": "20260921",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "롯데캐슬아이비",
       "use": "아파트",
       "area": 103.86,
@@ -2405,12 +2394,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "대교",
-      "use": "아파트",
-      "area": 133.65,
-      "floor": 2.0,
-      "year_built": "1975",
-      "amount_manwon": "370000",
+      "name": "(61-3)",
+      "use": "오피스텔",
+      "area": 58.59,
+      "floor": 11.0,
+      "year_built": "1991",
+      "amount_manwon": "40000",
+      "contract_day": "20260921",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "브라이튼 여의도",
+      "use": "오피스텔",
+      "area": 29.56,
+      "floor": 24.0,
+      "year_built": "2023",
+      "amount_manwon": "73000",
       "contract_day": "20260918",
       "gu": "영등포구"
     },
@@ -2438,12 +2438,12 @@
     },
     {
       "dong": "여의도동",
-      "name": "브라이튼 여의도",
-      "use": "오피스텔",
-      "area": 29.56,
-      "floor": 24.0,
-      "year_built": "2023",
-      "amount_manwon": "73000",
+      "name": "대교",
+      "use": "아파트",
+      "area": 133.65,
+      "floor": 2.0,
+      "year_built": "1975",
+      "amount_manwon": "370000",
       "contract_day": "20260918",
       "gu": "영등포구"
     },
@@ -2614,23 +2614,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "여의도자이",
-      "use": "오피스텔",
-      "area": 82.48,
-      "floor": 14.0,
-      "year_built": "2008",
-      "amount_manwon": "140000",
-      "contract_day": "20260831",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "민족통일 대통령 리빙텔",
       "use": "오피스텔",
       "area": 26.52,
       "floor": 12.0,
       "year_built": "2003",
       "amount_manwon": "17700",
+      "contract_day": "20260831",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "여의도자이",
+      "use": "오피스텔",
+      "area": 82.48,
+      "floor": 14.0,
+      "year_built": "2008",
+      "amount_manwon": "140000",
       "contract_day": "20260831",
       "gu": "영등포구"
     },
@@ -2691,23 +2691,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "콤비빌딩",
-      "use": "오피스텔",
-      "area": 89.54,
-      "floor": 8.0,
-      "year_built": "1994",
-      "amount_manwon": "38000",
-      "contract_day": "20260826",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "여의도파라곤",
       "use": "오피스텔",
       "area": 68.88,
       "floor": 3.0,
       "year_built": "2005",
       "amount_manwon": "93500",
+      "contract_day": "20260826",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "콤비빌딩",
+      "use": "오피스텔",
+      "area": 89.54,
+      "floor": 8.0,
+      "year_built": "1994",
+      "amount_manwon": "38000",
       "contract_day": "20260826",
       "gu": "영등포구"
     },
@@ -2720,6 +2720,17 @@
       "year_built": "2019",
       "amount_manwon": "25000",
       "contract_day": "20260823",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "한양",
+      "use": "아파트",
+      "area": 105.72,
+      "floor": 2.0,
+      "year_built": "1975",
+      "amount_manwon": "300000",
+      "contract_day": "20260821",
       "gu": "영등포구"
     },
     {
@@ -2746,17 +2757,6 @@
     },
     {
       "dong": "여의도동",
-      "name": "한양",
-      "use": "아파트",
-      "area": 105.72,
-      "floor": 2.0,
-      "year_built": "1975",
-      "amount_manwon": "300000",
-      "contract_day": "20260821",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "힐스테이트 여의도 파인루체",
       "use": "오피스텔",
       "area": 53.89,
@@ -2768,23 +2768,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "힐스테이트 여의도 파인루체",
-      "use": "오피스텔",
-      "area": 53.89,
-      "floor": 12.0,
-      "year_built": "2023",
-      "amount_manwon": "95000",
-      "contract_day": "20260818",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "여의도 프리베로 오피스텔",
       "use": "오피스텔",
       "area": 38.13,
       "floor": 4.0,
       "year_built": "2004",
       "amount_manwon": "23000",
+      "contract_day": "20260818",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "힐스테이트 여의도 파인루체",
+      "use": "오피스텔",
+      "area": 53.89,
+      "floor": 12.0,
+      "year_built": "2023",
+      "amount_manwon": "95000",
       "contract_day": "20260818",
       "gu": "영등포구"
     },
@@ -2834,34 +2834,34 @@
     },
     {
       "dong": "여의도동",
+      "name": "삼부",
+      "use": "아파트",
+      "area": 77.69,
+      "floor": 5.0,
+      "year_built": "1975",
+      "amount_manwon": "328000",
+      "contract_day": "20260812",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "삼부",
+      "use": "아파트",
+      "area": 77.69,
+      "floor": 5.0,
+      "year_built": "1975",
+      "amount_manwon": "328000",
+      "contract_day": "20260812",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
       "name": "콤비빌딩",
       "use": "오피스텔",
       "area": 84.1,
       "floor": 7.0,
       "year_built": "1994",
       "amount_manwon": "42700",
-      "contract_day": "20260812",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "삼부",
-      "use": "아파트",
-      "area": 77.69,
-      "floor": 5.0,
-      "year_built": "1975",
-      "amount_manwon": "328000",
-      "contract_day": "20260812",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "삼부",
-      "use": "아파트",
-      "area": 77.69,
-      "floor": 5.0,
-      "year_built": "1975",
-      "amount_manwon": "328000",
       "contract_day": "20260812",
       "gu": "영등포구"
     },
@@ -2922,23 +2922,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "미성",
-      "use": "아파트",
-      "area": 101.29,
-      "floor": 8.0,
-      "year_built": "1978",
-      "amount_manwon": "310000",
-      "contract_day": "20260806",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "삼부",
       "use": "아파트",
       "area": 177.09,
       "floor": 15.0,
       "year_built": "1975",
       "amount_manwon": "545000",
+      "contract_day": "20260806",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "미성",
+      "use": "아파트",
+      "area": 101.29,
+      "floor": 8.0,
+      "year_built": "1978",
+      "amount_manwon": "310000",
       "contract_day": "20260806",
       "gu": "영등포구"
     },
@@ -2999,12 +2999,12 @@
     },
     {
       "dong": "여의도동",
-      "name": "시범",
-      "use": "아파트",
-      "area": 118.12,
-      "floor": 11.0,
-      "year_built": "1971",
-      "amount_manwon": "355000",
+      "name": "한서리버파크",
+      "use": "오피스텔",
+      "area": 43.19,
+      "floor": 12.0,
+      "year_built": "1991",
+      "amount_manwon": "34000",
       "contract_day": "20260729",
       "gu": "영등포구"
     },
@@ -3021,12 +3021,12 @@
     },
     {
       "dong": "여의도동",
-      "name": "한서리버파크",
-      "use": "오피스텔",
-      "area": 43.19,
-      "floor": 12.0,
-      "year_built": "1991",
-      "amount_manwon": "34000",
+      "name": "시범",
+      "use": "아파트",
+      "area": 118.12,
+      "floor": 11.0,
+      "year_built": "1971",
+      "amount_manwon": "355000",
       "contract_day": "20260729",
       "gu": "영등포구"
     },
@@ -3043,17 +3043,6 @@
     },
     {
       "dong": "여의도동",
-      "name": "익스콘벤처타워",
-      "use": "오피스텔",
-      "area": 69.67,
-      "floor": 5.0,
-      "year_built": "2001",
-      "amount_manwon": "57500",
-      "contract_day": "20260725",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "여의도 the？ 아일랜드 파크",
       "use": "오피스텔",
       "area": 78.52,
@@ -3065,13 +3054,13 @@
     },
     {
       "dong": "여의도동",
-      "name": "시범",
-      "use": "아파트",
-      "area": 79.24,
-      "floor": 10.0,
-      "year_built": "1971",
-      "amount_manwon": "301000",
-      "contract_day": "20260724",
+      "name": "익스콘벤처타워",
+      "use": "오피스텔",
+      "area": 69.67,
+      "floor": 5.0,
+      "year_built": "2001",
+      "amount_manwon": "57500",
+      "contract_day": "20260725",
       "gu": "영등포구"
     },
     {
@@ -3087,12 +3076,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "한양",
+      "name": "시범",
       "use": "아파트",
-      "area": 105.72,
-      "floor": 3.0,
-      "year_built": "1975",
-      "amount_manwon": "300000",
+      "area": 79.24,
+      "floor": 10.0,
+      "year_built": "1971",
+      "amount_manwon": "301000",
+      "contract_day": "20260724",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "수정",
+      "use": "아파트",
+      "area": 74.55,
+      "floor": 13.0,
+      "year_built": "1976",
+      "amount_manwon": "236000",
       "contract_day": "20260723",
       "gu": "영등포구"
     },
@@ -3109,12 +3109,12 @@
     },
     {
       "dong": "여의도동",
-      "name": "수정",
+      "name": "한양",
       "use": "아파트",
-      "area": 74.55,
-      "floor": 13.0,
-      "year_built": "1976",
-      "amount_manwon": "236000",
+      "area": 105.72,
+      "floor": 3.0,
+      "year_built": "1975",
+      "amount_manwon": "300000",
       "contract_day": "20260723",
       "gu": "영등포구"
     },
@@ -3186,23 +3186,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "힐스테이트 여의도 파인루체",
-      "use": "오피스텔",
-      "area": 25.8,
-      "floor": 10.0,
-      "year_built": "2023",
-      "amount_manwon": "38500",
-      "contract_day": "20260716",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "콤비빌딩",
       "use": "오피스텔",
       "area": 50.02,
       "floor": 9.0,
       "year_built": "1994",
       "amount_manwon": "35300",
+      "contract_day": "20260716",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "힐스테이트 여의도 파인루체",
+      "use": "오피스텔",
+      "area": 25.8,
+      "floor": 10.0,
+      "year_built": "2023",
+      "amount_manwon": "38500",
       "contract_day": "20260716",
       "gu": "영등포구"
     },
@@ -3215,28 +3215,6 @@
       "year_built": "2023",
       "amount_manwon": "74500",
       "contract_day": "20260714",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "대교",
-      "use": "아파트",
-      "area": 133.65,
-      "floor": 5.0,
-      "year_built": "1975",
-      "amount_manwon": "390000",
-      "contract_day": "20260713",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "대교",
-      "use": "아파트",
-      "area": 133.65,
-      "floor": 5.0,
-      "year_built": "1975",
-      "amount_manwon": "390000",
-      "contract_day": "20260713",
       "gu": "영등포구"
     },
     {
@@ -3269,6 +3247,28 @@
       "floor": 6.0,
       "year_built": "1976",
       "amount_manwon": "245000",
+      "contract_day": "20260713",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "대교",
+      "use": "아파트",
+      "area": 133.65,
+      "floor": 5.0,
+      "year_built": "1975",
+      "amount_manwon": "390000",
+      "contract_day": "20260713",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "대교",
+      "use": "아파트",
+      "area": 133.65,
+      "floor": 5.0,
+      "year_built": "1975",
+      "amount_manwon": "390000",
       "contract_day": "20260713",
       "gu": "영등포구"
     },
@@ -3318,23 +3318,23 @@
     },
     {
       "dong": "여의도동",
+      "name": "(61-3)",
+      "use": "오피스텔",
+      "area": 29.3,
+      "floor": 5.0,
+      "year_built": "1991",
+      "amount_manwon": "18000",
+      "contract_day": "20260706",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
       "name": "삼부",
       "use": "아파트",
       "area": 92.13,
       "floor": 10.0,
       "year_built": "1975",
       "amount_manwon": "310000",
-      "contract_day": "20260706",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "브라이튼 여의도",
-      "use": "오피스텔",
-      "area": 29.98,
-      "floor": 13.0,
-      "year_built": "2023",
-      "amount_manwon": "67000",
       "contract_day": "20260706",
       "gu": "영등포구"
     },
@@ -3362,12 +3362,12 @@
     },
     {
       "dong": "여의도동",
-      "name": "(61-3)",
+      "name": "브라이튼 여의도",
       "use": "오피스텔",
-      "area": 29.3,
-      "floor": 5.0,
-      "year_built": "1991",
-      "amount_manwon": "18000",
+      "area": 29.98,
+      "floor": 13.0,
+      "year_built": "2023",
+      "amount_manwon": "67000",
       "contract_day": "20260706",
       "gu": "영등포구"
     },
@@ -3406,17 +3406,6 @@
     },
     {
       "dong": "여의도동",
-      "name": "롯데캐슬엠파이어",
-      "use": "아파트",
-      "area": 240.3,
-      "floor": 39.0,
-      "year_built": "2005",
-      "amount_manwon": "450000",
-      "contract_day": "20260702",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "여의도금호리첸시아",
       "use": "오피스텔",
       "area": 33.13,
@@ -3428,13 +3417,13 @@
     },
     {
       "dong": "여의도동",
-      "name": "한서리버파크",
-      "use": "오피스텔",
-      "area": 48.04,
-      "floor": 9.0,
-      "year_built": "1991",
-      "amount_manwon": "62000",
-      "contract_day": "20260701",
+      "name": "롯데캐슬엠파이어",
+      "use": "아파트",
+      "area": 240.3,
+      "floor": 39.0,
+      "year_built": "2005",
+      "amount_manwon": "450000",
+      "contract_day": "20260702",
       "gu": "영등포구"
     },
     {
@@ -3445,6 +3434,17 @@
       "floor": 12.0,
       "year_built": "2006",
       "amount_manwon": "295000",
+      "contract_day": "20260701",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "한서리버파크",
+      "use": "오피스텔",
+      "area": 48.04,
+      "floor": 9.0,
+      "year_built": "1991",
+      "amount_manwon": "62000",
       "contract_day": "20260701",
       "gu": "영등포구"
     },
@@ -3494,28 +3494,6 @@
     },
     {
       "dong": "여의도동",
-      "name": "삼부",
-      "use": "아파트",
-      "area": 92.13,
-      "floor": 13.0,
-      "year_built": "1975",
-      "amount_manwon": "306000",
-      "contract_day": "20260626",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "엘지여의도에클라트",
-      "use": "오피스텔",
-      "area": 37.96,
-      "floor": 12.0,
-      "year_built": "2003",
-      "amount_manwon": "28000",
-      "contract_day": "20260626",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "리첸시아",
       "use": "아파트",
       "area": 137.82,
@@ -3538,6 +3516,28 @@
     },
     {
       "dong": "여의도동",
+      "name": "엘지여의도에클라트",
+      "use": "오피스텔",
+      "area": 37.96,
+      "floor": 12.0,
+      "year_built": "2003",
+      "amount_manwon": "28000",
+      "contract_day": "20260626",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "삼부",
+      "use": "아파트",
+      "area": 92.13,
+      "floor": 13.0,
+      "year_built": "1975",
+      "amount_manwon": "306000",
+      "contract_day": "20260626",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
       "name": "대우트럼프월드Ⅰ",
       "use": "아파트",
       "area": 107.1,
@@ -3545,17 +3545,6 @@
       "year_built": "2002",
       "amount_manwon": "267000",
       "contract_day": "20260625",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "시범",
-      "use": "아파트",
-      "area": 79.24,
-      "floor": 7.0,
-      "year_built": "1971",
-      "amount_manwon": "295000",
-      "contract_day": "20260624",
       "gu": "영등포구"
     },
     {
@@ -3571,13 +3560,13 @@
     },
     {
       "dong": "여의도동",
-      "name": "여의도파라곤",
-      "use": "오피스텔",
-      "area": 47.54,
-      "floor": 8.0,
-      "year_built": "2005",
-      "amount_manwon": "38500",
-      "contract_day": "20260623",
+      "name": "시범",
+      "use": "아파트",
+      "area": 79.24,
+      "floor": 7.0,
+      "year_built": "1971",
+      "amount_manwon": "295000",
+      "contract_day": "20260624",
       "gu": "영등포구"
     },
     {
@@ -3588,6 +3577,17 @@
       "floor": 19.0,
       "year_built": "1994",
       "amount_manwon": "180000",
+      "contract_day": "20260623",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "여의도파라곤",
+      "use": "오피스텔",
+      "area": 47.54,
+      "floor": 8.0,
+      "year_built": "2005",
+      "amount_manwon": "38500",
       "contract_day": "20260623",
       "gu": "영등포구"
     },
@@ -3604,23 +3604,12 @@
     },
     {
       "dong": "여의도동",
-      "name": "여의도자이",
+      "name": "힐스테이트 여의도 파인루체",
       "use": "오피스텔",
-      "area": 82.04,
-      "floor": 17.0,
-      "year_built": "2008",
-      "amount_manwon": "126000",
-      "contract_day": "20260618",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "시범",
-      "use": "아파트",
-      "area": 118.12,
-      "floor": 12.0,
-      "year_built": "1971",
-      "amount_manwon": "350000",
+      "area": 53.77,
+      "floor": 14.0,
+      "year_built": "2023",
+      "amount_manwon": "95000",
       "contract_day": "20260618",
       "gu": "영등포구"
     },
@@ -3637,6 +3626,17 @@
     },
     {
       "dong": "여의도동",
+      "name": "시범",
+      "use": "아파트",
+      "area": 118.12,
+      "floor": 12.0,
+      "year_built": "1971",
+      "amount_manwon": "350000",
+      "contract_day": "20260618",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
       "name": "삼부",
       "use": "아파트",
       "area": 106.38,
@@ -3648,24 +3648,13 @@
     },
     {
       "dong": "여의도동",
-      "name": "힐스테이트 여의도 파인루체",
+      "name": "여의도자이",
       "use": "오피스텔",
-      "area": 53.77,
-      "floor": 14.0,
-      "year_built": "2023",
-      "amount_manwon": "95000",
+      "area": 82.04,
+      "floor": 17.0,
+      "year_built": "2008",
+      "amount_manwon": "126000",
       "contract_day": "20260618",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "삼부",
-      "use": "아파트",
-      "area": 92.13,
-      "floor": 6.0,
-      "year_built": "1975",
-      "amount_manwon": "305000",
-      "contract_day": "20260617",
       "gu": "영등포구"
     },
     {
@@ -3676,6 +3665,17 @@
       "floor": 15.0,
       "year_built": "2019",
       "amount_manwon": "37500",
+      "contract_day": "20260617",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "삼부",
+      "use": "아파트",
+      "area": 92.13,
+      "floor": 6.0,
+      "year_built": "1975",
+      "amount_manwon": "305000",
       "contract_day": "20260617",
       "gu": "영등포구"
     },
@@ -3714,6 +3714,17 @@
     },
     {
       "dong": "여의도동",
+      "name": "은하",
+      "use": "아파트",
+      "area": 121.52,
+      "floor": 6.0,
+      "year_built": "1974",
+      "amount_manwon": "285000",
+      "contract_day": "20260613",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
       "name": "시범",
       "use": "아파트",
       "area": 79.24,
@@ -3731,17 +3742,6 @@
       "floor": 14.0,
       "year_built": "2019",
       "amount_manwon": "39300",
-      "contract_day": "20260613",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "은하",
-      "use": "아파트",
-      "area": 121.52,
-      "floor": 6.0,
-      "year_built": "1974",
-      "amount_manwon": "285000",
       "contract_day": "20260613",
       "gu": "영등포구"
     },
@@ -3780,6 +3780,17 @@
     },
     {
       "dong": "여의도동",
+      "name": "수정",
+      "use": "아파트",
+      "area": 150.65,
+      "floor": 6.0,
+      "year_built": "1976",
+      "amount_manwon": "298000",
+      "contract_day": "20260609",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
       "name": "한양",
       "use": "아파트",
       "area": 109.42,
@@ -3787,17 +3798,6 @@
       "year_built": "1975",
       "amount_manwon": "300000",
       "contract_day": "20260609",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "대교",
-      "use": "아파트",
-      "area": 95.5,
-      "floor": 4.0,
-      "year_built": "1975",
-      "amount_manwon": "305000",
-      "contract_day": "20260608",
       "gu": "영등포구"
     },
     {
@@ -3813,6 +3813,17 @@
     },
     {
       "dong": "여의도동",
+      "name": "대교",
+      "use": "아파트",
+      "area": 95.5,
+      "floor": 4.0,
+      "year_built": "1975",
+      "amount_manwon": "305000",
+      "contract_day": "20260608",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
       "name": "미성",
       "use": "아파트",
       "area": 92.53,
@@ -3820,17 +3831,6 @@
       "year_built": "1978",
       "amount_manwon": "271500",
       "contract_day": "20260606",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "대교",
-      "use": "아파트",
-      "area": 133.65,
-      "floor": 1.0,
-      "year_built": "1975",
-      "amount_manwon": "340000",
-      "contract_day": "20260605",
       "gu": "영등포구"
     },
     {
@@ -3848,11 +3848,11 @@
       "dong": "여의도동",
       "name": "대교",
       "use": "아파트",
-      "area": 95.5,
-      "floor": 5.0,
+      "area": 133.65,
+      "floor": 1.0,
       "year_built": "1975",
-      "amount_manwon": "301000",
-      "contract_day": "20260604",
+      "amount_manwon": "340000",
+      "contract_day": "20260605",
       "gu": "영등포구"
     },
     {
@@ -3863,6 +3863,17 @@
       "floor": 11.0,
       "year_built": "2005",
       "amount_manwon": "25000",
+      "contract_day": "20260604",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "대교",
+      "use": "아파트",
+      "area": 95.5,
+      "floor": 5.0,
+      "year_built": "1975",
+      "amount_manwon": "301000",
       "contract_day": "20260604",
       "gu": "영등포구"
     },
@@ -3879,23 +3890,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "시범",
-      "use": "아파트",
-      "area": 79.24,
-      "floor": 5.0,
-      "year_built": "1971",
-      "amount_manwon": "277000",
-      "contract_day": "20260603",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "수정",
       "use": "아파트",
       "area": 74.55,
       "floor": 15.0,
       "year_built": "1976",
       "amount_manwon": "228000",
+      "contract_day": "20260603",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "시범",
+      "use": "아파트",
+      "area": 79.24,
+      "floor": 5.0,
+      "year_built": "1971",
+      "amount_manwon": "277000",
       "contract_day": "20260603",
       "gu": "영등포구"
     },
@@ -3934,6 +3945,17 @@
     },
     {
       "dong": "여의도동",
+      "name": "롯데캐슬아이비",
+      "use": "아파트",
+      "area": 137.09,
+      "floor": 23.0,
+      "year_built": "2005",
+      "amount_manwon": "261000",
+      "contract_day": "20260528",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
       "name": "브라이튼여의도",
       "use": "아파트",
       "area": 113.965,
@@ -3967,23 +3989,12 @@
     },
     {
       "dong": "여의도동",
-      "name": "롯데캐슬아이비",
-      "use": "아파트",
-      "area": 137.09,
-      "floor": 23.0,
-      "year_built": "2005",
-      "amount_manwon": "261000",
-      "contract_day": "20260528",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "브라이튼 여의도",
+      "name": "한서리버파크",
       "use": "오피스텔",
-      "area": 29.69,
-      "floor": 17.0,
-      "year_built": "2023",
-      "amount_manwon": "70000",
+      "area": 32.89,
+      "floor": 13.0,
+      "year_built": "1991",
+      "amount_manwon": "32000",
       "contract_day": "20260526",
       "gu": "영등포구"
     },
@@ -4000,24 +4011,13 @@
     },
     {
       "dong": "여의도동",
-      "name": "한서리버파크",
+      "name": "브라이튼 여의도",
       "use": "오피스텔",
-      "area": 32.89,
-      "floor": 13.0,
-      "year_built": "1991",
-      "amount_manwon": "32000",
+      "area": 29.69,
+      "floor": 17.0,
+      "year_built": "2023",
+      "amount_manwon": "70000",
       "contract_day": "20260526",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "수정",
-      "use": "아파트",
-      "area": 150.65,
-      "floor": 1.0,
-      "year_built": "1976",
-      "amount_manwon": "275000",
-      "contract_day": "20260523",
       "gu": "영등포구"
     },
     {
@@ -4028,6 +4028,17 @@
       "floor": 6.0,
       "year_built": "2008",
       "amount_manwon": "125500",
+      "contract_day": "20260523",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "수정",
+      "use": "아파트",
+      "area": 150.65,
+      "floor": 1.0,
+      "year_built": "1976",
+      "amount_manwon": "275000",
       "contract_day": "20260523",
       "gu": "영등포구"
     },
@@ -4066,6 +4077,138 @@
     },
     {
       "dong": "여의도동",
+      "name": "롯데캐슬아이비",
+      "use": "아파트",
+      "area": 137.09,
+      "floor": 22.0,
+      "year_built": "2005",
+      "amount_manwon": "213000",
+      "contract_day": "20260520",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "대우트럼프월드2",
+      "use": "오피스텔",
+      "area": 56.93,
+      "floor": 4.0,
+      "year_built": "2003",
+      "amount_manwon": "60000",
+      "contract_day": "20260520",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "한서리버파크",
+      "use": "오피스텔",
+      "area": 32.89,
+      "floor": 5.0,
+      "year_built": "1991",
+      "amount_manwon": "35217",
+      "contract_day": "20260520",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "한서리버파크",
+      "use": "오피스텔",
+      "area": 48.04,
+      "floor": 5.0,
+      "year_built": "1991",
+      "amount_manwon": "51473",
+      "contract_day": "20260520",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "한서리버파크",
+      "use": "오피스텔",
+      "area": 32.89,
+      "floor": 5.0,
+      "year_built": "1991",
+      "amount_manwon": "35217",
+      "contract_day": "20260520",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "한서리버파크",
+      "use": "오피스텔",
+      "area": 48.04,
+      "floor": 5.0,
+      "year_built": "1991",
+      "amount_manwon": "51473",
+      "contract_day": "20260520",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "한서리버파크",
+      "use": "오피스텔",
+      "area": 32.89,
+      "floor": 5.0,
+      "year_built": "1991",
+      "amount_manwon": "35217",
+      "contract_day": "20260520",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "한서리버파크",
+      "use": "오피스텔",
+      "area": 32.89,
+      "floor": 5.0,
+      "year_built": "1991",
+      "amount_manwon": "35217",
+      "contract_day": "20260520",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "한서리버파크",
+      "use": "오피스텔",
+      "area": 32.89,
+      "floor": 5.0,
+      "year_built": "1991",
+      "amount_manwon": "35217",
+      "contract_day": "20260520",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "한서리버파크",
+      "use": "오피스텔",
+      "area": 77.64,
+      "floor": 5.0,
+      "year_built": "1991",
+      "amount_manwon": "83215",
+      "contract_day": "20260520",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "한서리버파크",
+      "use": "오피스텔",
+      "area": 32.89,
+      "floor": 5.0,
+      "year_built": "1991",
+      "amount_manwon": "35217",
+      "contract_day": "20260520",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "한서리버파크",
+      "use": "오피스텔",
+      "area": 32.89,
+      "floor": 5.0,
+      "year_built": "1991",
+      "amount_manwon": "35217",
+      "contract_day": "20260520",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
       "name": "한서리버파크",
       "use": "오피스텔",
       "area": 32.89,
@@ -4083,94 +4226,6 @@
       "floor": 5.0,
       "year_built": "1991",
       "amount_manwon": "28698",
-      "contract_day": "20260520",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "한서리버파크",
-      "use": "오피스텔",
-      "area": 32.89,
-      "floor": 5.0,
-      "year_built": "1991",
-      "amount_manwon": "35217",
-      "contract_day": "20260520",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "한서리버파크",
-      "use": "오피스텔",
-      "area": 32.89,
-      "floor": 5.0,
-      "year_built": "1991",
-      "amount_manwon": "35217",
-      "contract_day": "20260520",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "한서리버파크",
-      "use": "오피스텔",
-      "area": 32.89,
-      "floor": 5.0,
-      "year_built": "1991",
-      "amount_manwon": "35217",
-      "contract_day": "20260520",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "한서리버파크",
-      "use": "오피스텔",
-      "area": 32.89,
-      "floor": 5.0,
-      "year_built": "1991",
-      "amount_manwon": "35217",
-      "contract_day": "20260520",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "한서리버파크",
-      "use": "오피스텔",
-      "area": 32.89,
-      "floor": 5.0,
-      "year_built": "1991",
-      "amount_manwon": "35217",
-      "contract_day": "20260520",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "한서리버파크",
-      "use": "오피스텔",
-      "area": 32.89,
-      "floor": 5.0,
-      "year_built": "1991",
-      "amount_manwon": "35217",
-      "contract_day": "20260520",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "한서리버파크",
-      "use": "오피스텔",
-      "area": 32.89,
-      "floor": 5.0,
-      "year_built": "1991",
-      "amount_manwon": "35217",
-      "contract_day": "20260520",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "한서리버파크",
-      "use": "오피스텔",
-      "area": 32.89,
-      "floor": 5.0,
-      "year_built": "1991",
-      "amount_manwon": "35217",
       "contract_day": "20260520",
       "gu": "영등포구"
     },
@@ -4222,66 +4277,11 @@
       "dong": "여의도동",
       "name": "한서리버파크",
       "use": "오피스텔",
-      "area": 48.04,
+      "area": 32.89,
       "floor": 5.0,
       "year_built": "1991",
-      "amount_manwon": "51473",
+      "amount_manwon": "35217",
       "contract_day": "20260520",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "한서리버파크",
-      "use": "오피스텔",
-      "area": 48.04,
-      "floor": 5.0,
-      "year_built": "1991",
-      "amount_manwon": "51473",
-      "contract_day": "20260520",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "한서리버파크",
-      "use": "오피스텔",
-      "area": 77.64,
-      "floor": 5.0,
-      "year_built": "1991",
-      "amount_manwon": "83215",
-      "contract_day": "20260520",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "롯데캐슬아이비",
-      "use": "아파트",
-      "area": 137.09,
-      "floor": 22.0,
-      "year_built": "2005",
-      "amount_manwon": "213000",
-      "contract_day": "20260520",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "대우트럼프월드2",
-      "use": "오피스텔",
-      "area": 56.93,
-      "floor": 4.0,
-      "year_built": "2003",
-      "amount_manwon": "60000",
-      "contract_day": "20260520",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "미성",
-      "use": "아파트",
-      "area": 92.56,
-      "floor": 10.0,
-      "year_built": "1978",
-      "amount_manwon": "267000",
-      "contract_day": "20260519",
       "gu": "영등포구"
     },
     {
@@ -4297,13 +4297,13 @@
     },
     {
       "dong": "여의도동",
-      "name": "진주",
+      "name": "미성",
       "use": "아파트",
-      "area": 94.31,
+      "area": 92.56,
       "floor": 10.0,
-      "year_built": "1977",
-      "amount_manwon": "249500",
-      "contract_day": "20260518",
+      "year_built": "1978",
+      "amount_manwon": "267000",
+      "contract_day": "20260519",
       "gu": "영등포구"
     },
     {
@@ -4314,6 +4314,17 @@
       "floor": 5.0,
       "year_built": "2005",
       "amount_manwon": "99000",
+      "contract_day": "20260518",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "진주",
+      "use": "아파트",
+      "area": 94.31,
+      "floor": 10.0,
+      "year_built": "1977",
+      "amount_manwon": "249500",
       "contract_day": "20260518",
       "gu": "영등포구"
     },
@@ -4385,6 +4396,17 @@
     },
     {
       "dong": "여의도동",
+      "name": "여의도파라곤",
+      "use": "오피스텔",
+      "area": 40.4,
+      "floor": 4.0,
+      "year_built": "2005",
+      "amount_manwon": "31000",
+      "contract_day": "20260511",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
       "name": "여의도금호리첸시아",
       "use": "오피스텔",
       "area": 43.56,
@@ -4407,17 +4429,6 @@
     },
     {
       "dong": "여의도동",
-      "name": "여의도파라곤",
-      "use": "오피스텔",
-      "area": 40.4,
-      "floor": 4.0,
-      "year_built": "2005",
-      "amount_manwon": "31000",
-      "contract_day": "20260511",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "시범",
       "use": "아파트",
       "area": 156.99,
@@ -4432,9 +4443,9 @@
       "name": "브라이튼 여의도",
       "use": "오피스텔",
       "area": 29.56,
-      "floor": 13.0,
+      "floor": 11.0,
       "year_built": "2023",
-      "amount_manwon": "65000",
+      "amount_manwon": "63000",
       "contract_day": "20260509",
       "gu": "영등포구"
     },
@@ -4443,9 +4454,9 @@
       "name": "브라이튼 여의도",
       "use": "오피스텔",
       "area": 29.56,
-      "floor": 11.0,
+      "floor": 13.0,
       "year_built": "2023",
-      "amount_manwon": "63000",
+      "amount_manwon": "65000",
       "contract_day": "20260509",
       "gu": "영등포구"
     },
@@ -4495,23 +4506,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "브라이튼 여의도",
-      "use": "오피스텔",
-      "area": 29.99,
-      "floor": 21.0,
-      "year_built": "2023",
-      "amount_manwon": "71000",
-      "contract_day": "20260506",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "여의도 the？ 아일랜드 파크",
       "use": "오피스텔",
       "area": 154.44,
       "floor": 12.0,
       "year_built": "2006",
       "amount_manwon": "295000",
+      "contract_day": "20260506",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "브라이튼 여의도",
+      "use": "오피스텔",
+      "area": 29.99,
+      "floor": 21.0,
+      "year_built": "2023",
+      "amount_manwon": "71000",
       "contract_day": "20260506",
       "gu": "영등포구"
     },
@@ -4528,17 +4539,6 @@
     },
     {
       "dong": "여의도동",
-      "name": "여의도파크센터",
-      "use": "오피스텔",
-      "area": 114.97,
-      "floor": 27.0,
-      "year_built": "2007",
-      "amount_manwon": "178000",
-      "contract_day": "20260504",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "여의도자이",
       "use": "오피스텔",
       "area": 82.48,
@@ -4550,12 +4550,12 @@
     },
     {
       "dong": "여의도동",
-      "name": "삼부",
-      "use": "아파트",
-      "area": 92.13,
-      "floor": 8.0,
-      "year_built": "1975",
-      "amount_manwon": "281000",
+      "name": "여의도파크센터",
+      "use": "오피스텔",
+      "area": 114.97,
+      "floor": 27.0,
+      "year_built": "2007",
+      "amount_manwon": "178000",
       "contract_day": "20260504",
       "gu": "영등포구"
     },
@@ -4572,6 +4572,17 @@
     },
     {
       "dong": "여의도동",
+      "name": "삼부",
+      "use": "아파트",
+      "area": 92.13,
+      "floor": 8.0,
+      "year_built": "1975",
+      "amount_manwon": "281000",
+      "contract_day": "20260504",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
       "name": "순복음(초원)",
       "use": "아파트",
       "area": 66.94,
@@ -4583,23 +4594,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "대교",
-      "use": "아파트",
-      "area": 151.74,
-      "floor": 9.0,
-      "year_built": "1975",
-      "amount_manwon": "418850",
-      "contract_day": "20260430",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "삼부",
       "use": "아파트",
       "area": 135.8,
       "floor": 4.0,
       "year_built": "1975",
       "amount_manwon": "360000",
+      "contract_day": "20260430",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "대교",
+      "use": "아파트",
+      "area": 151.74,
+      "floor": 9.0,
+      "year_built": "1975",
+      "amount_manwon": "418850",
       "contract_day": "20260430",
       "gu": "영등포구"
     },
@@ -4627,23 +4638,12 @@
     },
     {
       "dong": "여의도동",
-      "name": "브라이튼여의도",
+      "name": "광장",
       "use": "아파트",
-      "area": 84.132,
-      "floor": 47.0,
-      "year_built": "2023",
-      "amount_manwon": "430000",
-      "contract_day": "20260428",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "브라이튼여의도",
-      "use": "아파트",
-      "area": 84.132,
-      "floor": 29.0,
-      "year_built": "2023",
-      "amount_manwon": "390000",
+      "area": 136.63,
+      "floor": 10.0,
+      "year_built": "1978",
+      "amount_manwon": "354000",
       "contract_day": "20260428",
       "gu": "영등포구"
     },
@@ -4660,12 +4660,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "광장",
+      "name": "브라이튼여의도",
       "use": "아파트",
-      "area": 136.63,
-      "floor": 10.0,
-      "year_built": "1978",
-      "amount_manwon": "354000",
+      "area": 84.132,
+      "floor": 29.0,
+      "year_built": "2023",
+      "amount_manwon": "390000",
+      "contract_day": "20260428",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "브라이튼여의도",
+      "use": "아파트",
+      "area": 84.132,
+      "floor": 47.0,
+      "year_built": "2023",
+      "amount_manwon": "430000",
       "contract_day": "20260428",
       "gu": "영등포구"
     },
@@ -4726,17 +4737,6 @@
     },
     {
       "dong": "여의도동",
-      "name": "롯데캐슬엠파이어",
-      "use": "아파트",
-      "area": 126.75,
-      "floor": 21.0,
-      "year_built": "2005",
-      "amount_manwon": "245000",
-      "contract_day": "20260422",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "(주)신한 여의도 드림리버 오피스텔",
       "use": "오피스텔",
       "area": 24.5,
@@ -4748,12 +4748,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "엘지여의도에클라트",
-      "use": "오피스텔",
-      "area": 39.12,
-      "floor": 10.0,
-      "year_built": "2003",
-      "amount_manwon": "38000",
+      "name": "롯데캐슬엠파이어",
+      "use": "아파트",
+      "area": 126.75,
+      "floor": 21.0,
+      "year_built": "2005",
+      "amount_manwon": "245000",
+      "contract_day": "20260422",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "라이프콤비",
+      "use": "아파트",
+      "area": 131.6,
+      "floor": 16.0,
+      "year_built": "1994",
+      "amount_manwon": "155000",
       "contract_day": "20260421",
       "gu": "영등포구"
     },
@@ -4794,17 +4805,6 @@
       "dong": "여의도동",
       "name": "공작",
       "use": "아파트",
-      "area": 126.02,
-      "floor": 1.0,
-      "year_built": "1976",
-      "amount_manwon": "300000",
-      "contract_day": "20260417",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "공작",
-      "use": "아파트",
       "area": 125.75,
       "floor": 12.0,
       "year_built": "1976",
@@ -4814,13 +4814,13 @@
     },
     {
       "dong": "여의도동",
-      "name": "KCC파크타운",
-      "use": "오피스텔",
-      "area": 40.47,
-      "floor": 9.0,
-      "year_built": "2005",
-      "amount_manwon": "17000",
-      "contract_day": "20260416",
+      "name": "공작",
+      "use": "아파트",
+      "area": 126.02,
+      "floor": 1.0,
+      "year_built": "1976",
+      "amount_manwon": "300000",
+      "contract_day": "20260417",
       "gu": "영등포구"
     },
     {
@@ -4843,6 +4843,28 @@
       "year_built": "2023",
       "amount_manwon": "68000",
       "contract_day": "20260416",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "KCC파크타운",
+      "use": "오피스텔",
+      "area": 40.47,
+      "floor": 9.0,
+      "year_built": "2005",
+      "amount_manwon": "17000",
+      "contract_day": "20260416",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "미성",
+      "use": "아파트",
+      "area": 92.56,
+      "floor": 7.0,
+      "year_built": "1978",
+      "amount_manwon": "258000",
+      "contract_day": "20260415",
       "gu": "영등포구"
     },
     {
@@ -4880,13 +4902,13 @@
     },
     {
       "dong": "여의도동",
-      "name": "미성",
-      "use": "아파트",
-      "area": 92.56,
-      "floor": 7.0,
-      "year_built": "1978",
-      "amount_manwon": "258000",
-      "contract_day": "20260415",
+      "name": "브라이튼 여의도",
+      "use": "오피스텔",
+      "area": 44.54,
+      "floor": 26.0,
+      "year_built": "2023",
+      "amount_manwon": "120000",
+      "contract_day": "20260414",
       "gu": "영등포구"
     },
     {
@@ -4897,17 +4919,6 @@
       "floor": 7.0,
       "year_built": "1975",
       "amount_manwon": "282000",
-      "contract_day": "20260414",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "브라이튼 여의도",
-      "use": "오피스텔",
-      "area": 44.54,
-      "floor": 26.0,
-      "year_built": "2023",
-      "amount_manwon": "120000",
       "contract_day": "20260414",
       "gu": "영등포구"
     },
@@ -4924,23 +4935,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "(주)신한 여의도 드림리버 오피스텔",
-      "use": "오피스텔",
-      "area": 22.47,
-      "floor": 13.0,
-      "year_built": "2019",
-      "amount_manwon": "23500",
-      "contract_day": "20260411",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "공작",
       "use": "아파트",
       "area": 126.02,
       "floor": 7.0,
       "year_built": "1976",
       "amount_manwon": "317000",
+      "contract_day": "20260411",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "(주)신한 여의도 드림리버 오피스텔",
+      "use": "오피스텔",
+      "area": 22.47,
+      "floor": 13.0,
+      "year_built": "2019",
+      "amount_manwon": "23500",
       "contract_day": "20260411",
       "gu": "영등포구"
     },
@@ -4968,17 +4979,6 @@
     },
     {
       "dong": "여의도동",
-      "name": "광장",
-      "use": "아파트",
-      "area": 102.25,
-      "floor": 4.0,
-      "year_built": "1978",
-      "amount_manwon": "320000",
-      "contract_day": "20260408",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "진주",
       "use": "아파트",
       "area": 48.26,
@@ -4990,13 +4990,13 @@
     },
     {
       "dong": "여의도동",
-      "name": "공작",
+      "name": "광장",
       "use": "아파트",
-      "area": 126.02,
-      "floor": 1.0,
-      "year_built": "1976",
-      "amount_manwon": "310000",
-      "contract_day": "20260407",
+      "area": 102.25,
+      "floor": 4.0,
+      "year_built": "1978",
+      "amount_manwon": "320000",
+      "contract_day": "20260408",
       "gu": "영등포구"
     },
     {
@@ -5007,6 +5007,17 @@
       "floor": 8.0,
       "year_built": "1977",
       "amount_manwon": "246000",
+      "contract_day": "20260407",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "공작",
+      "use": "아파트",
+      "area": 126.02,
+      "floor": 1.0,
+      "year_built": "1976",
+      "amount_manwon": "310000",
       "contract_day": "20260407",
       "gu": "영등포구"
     },
@@ -5056,17 +5067,6 @@
     },
     {
       "dong": "여의도동",
-      "name": "파크라움 여의도",
-      "use": "오피스텔",
-      "area": 50.11,
-      "floor": 12.0,
-      "year_built": "2023",
-      "amount_manwon": "75719",
-      "contract_day": "20260403",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "브라이튼 여의도",
       "use": "오피스텔",
       "area": 29.98,
@@ -5089,6 +5089,17 @@
     },
     {
       "dong": "여의도동",
+      "name": "파크라움 여의도",
+      "use": "오피스텔",
+      "area": 50.11,
+      "floor": 12.0,
+      "year_built": "2023",
+      "amount_manwon": "75719",
+      "contract_day": "20260403",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
       "name": "여의도파크센터",
       "use": "오피스텔",
       "area": 128.06,
@@ -5100,23 +5111,23 @@
     },
     {
       "dong": "여의도동",
-      "name": "S-TRENUE",
-      "use": "오피스텔",
-      "area": 105.12,
-      "floor": 17.0,
-      "year_built": "2009",
-      "amount_manwon": "160000",
-      "contract_day": "20260402",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
       "name": "엘지여의도에클라트",
       "use": "오피스텔",
       "area": 39.12,
       "floor": 7.0,
       "year_built": "2003",
       "amount_manwon": "29000",
+      "contract_day": "20260402",
+      "gu": "영등포구"
+    },
+    {
+      "dong": "여의도동",
+      "name": "S-TRENUE",
+      "use": "오피스텔",
+      "area": 105.12,
+      "floor": 17.0,
+      "year_built": "2009",
+      "amount_manwon": "160000",
       "contract_day": "20260402",
       "gu": "영등포구"
     },
@@ -5195,17 +5206,6 @@
       "year_built": "1975",
       "amount_manwon": "290000",
       "contract_day": "20260328",
-      "gu": "영등포구"
-    },
-    {
-      "dong": "여의도동",
-      "name": "(주)신한 여의도 드림리버 오피스텔",
-      "use": "오피스텔",
-      "area": 29.55,
-      "floor": 15.0,
-      "year_built": "2019",
-      "amount_manwon": "37500",
-      "contract_day": "20260326",
       "gu": "영등포구"
     }
   ],
